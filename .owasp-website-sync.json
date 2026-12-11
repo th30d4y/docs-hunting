@@ -147,6 +147,7 @@
     "src/lib/catalog-data.test.ts",
     "src/lib/copy-text.ts",
     "src/lib/docs-data.ts",
+    "src/lib/docs-markdown.test.ts",
     "src/lib/docs-markdown.ts",
     "src/lib/heading-anchors.test.ts",
     "src/lib/inline-links.test.ts",
