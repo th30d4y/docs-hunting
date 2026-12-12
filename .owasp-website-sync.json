@@ -79,7 +79,6 @@
     "public/payload-catalog/xs-leaks.json",
     "public/payload-catalog/xss.json",
     "public/payload-catalog/xxe.json",
-    "public/redirect-to-primary.js",
     "public/vercel.svg",
     "public/window.svg",
     "src/app/about/about.module.css",
